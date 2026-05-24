@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎯 Guess My Number!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+
+    <div class="container">
+        <header>
+            <button class="btn again">🔄 New Game</button>
+            <h1>🎯 Guess My Number!</h1>
+            <p class="between">Between 1 and 25</p>
+        </header>
+        <div class="number-box">
+            <div class="number">?</div>
+        </div>
+
+        <main>
+            <section class="left">
+                <div class="input-wrapper">
+                    <input type="number" class="guess" min="1" max="50" placeholder="?">
+                    <button class="btn check">Check! 🚀</button>
+                </div>
+                <p class="message">🤔 Start guessing...</p>
+            </section>
+
+            <section class="right">
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-icon">💯</div>
+                        <div class="stat-info">
+                            <p class="stat-label">Current Score</p>
+                            <p class="score">20</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card highlight">
+                        <div class="stat-icon">🏆</div>
+                        <div class="stat-info">
+                            <p class="stat-label">Highscore</p>
+                            <p class="highscore">0</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
